@@ -22,7 +22,9 @@ Drop sudo from the above command if running on Windows. Depending on the platfor
 Ionic comes with a convenient command line utility to start, build, and package Ionic apps.
 To install it, simply run:
 
-**$ sudo npm install -g ionic**
+```bash
+$ sudo npm install -g ionic
+```
 
 
 
