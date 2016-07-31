@@ -2,4 +2,4 @@
 
 1. Open SublimeText, and use File > Open. Select the ionic-example-app folder and click the open button. This will open the whole folder for easier navigation. 
 2. Open the file **app.js** under **www > js** folder. Now, replace the **APP ID** and **JAVASCRIPT ID** with yours from your Parse dashboard.
-![](http://imgur.com/e4xtWIm)
+![s](http://imgur.com/e4xtWIm)
