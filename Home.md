@@ -6,8 +6,8 @@ This wiki will guide you through downloading the example app and starting to dev
 
 Start by following these steps:
 
-1. Read the Introduction
-2. Install all of the tools from the tools list
+1. Read the [Introduction](https://github.com/haeminn/ionic-example-app/wiki/Introduction)
+2. Install all of the tools from the [tools list](https://github.com/haeminn/ionic-example-app/wiki/tools)
 3. Download this project to your computer. Follow the Download instructions to copy the project files.
 4. Add the parse keys to the app Follow the parse keys guide to configure the app to work with your parse account.
 5. Learn how to add a button in our app Follow our guide to adding a button. You can view changes by reloading the page.
