@@ -7,7 +7,7 @@
 Cordova is an open source mobile development framework that allows you to use standard web technologies - HTML, CSS and JavaScript for cross-platform development. 
 First, we will go and install the most recent version of Apache Cordova, which will take our app and bundle it into a native wrapper to turn it into a traditional native app.
 
-### **Make sure Node.JS is installed beforehand. [Node.JS](https://nodejs.org/en/download/)**
+### **Make sure [Node.JS](https://nodejs.org/en/download/)is installed beforehand.**
 
 Open up Terminal and run the following commands.
 
