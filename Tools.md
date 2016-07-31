@@ -11,7 +11,9 @@ First, we will go and install the most recent version of Apache Cordova, which w
 
 Open up Terminal and run the following commands.
 
-**$ sudo npm install -g cordova**
+```bash
+$ sudo npm install -g cordova
+```
 
 Drop sudo from the above command if running on Windows. Depending on the platforms you wish to develop for, you’ll need to install platform-specific tools. Follow the Cordova platform guides for Android and iOS to make sure you have everything needed for development on those platforms. Luckily, you’ll only need to do this once.
 
