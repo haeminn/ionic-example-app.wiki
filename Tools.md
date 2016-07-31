@@ -1,13 +1,13 @@
 # This is a list of tools that you will need to develop an Ionic App
 
-### First, make sure you have everything downloaded from the Clinic's Web app [wiki](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools). 
+## First, make sure you have everything downloaded from the Clinic's Web app [wiki](https://github.com/umich-software-prototyping-clinic/web-app/wiki/Tools). 
 
 ## Installing Cordova
 
 Cordova is an open source mobile development framework that allows you to use standard web technologies - HTML, CSS and JavaScript for cross-platform development. 
 First, we will go and install the most recent version of Apache Cordova, which will take our app and bundle it into a native wrapper to turn it into a traditional native app.
 
-**Make sure Node.JS is installed beforehand. [Node.JS](https://nodejs.org/en/download/)**
+### **Make sure Node.JS is installed beforehand. [Node.JS](https://nodejs.org/en/download/)**
 
 Open up Terminal and run the following commands.
 
